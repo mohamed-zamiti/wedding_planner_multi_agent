@@ -1,0 +1,16 @@
+# secrets
+.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# saved plans (created at runtime)
+data/
+
+# editor and OS
+.DS_Store
+.vscode/
+.idea/

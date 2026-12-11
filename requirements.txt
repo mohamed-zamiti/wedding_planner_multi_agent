@@ -1,0 +1,17 @@
+# Use this file with pip:  pip install -r requirements.txt
+# With uv you do not need it: pyproject.toml has the same list (run `uv sync`).
+
+# agent
+langchain>=1.0
+langgraph>=1.0
+langchain-google-genai>=3.0
+langchain-community>=0.4
+langchain-mcp-adapters>=0.3.2
+mcp>=1.20
+tavily-python>=0.7
+sqlalchemy>=2.0
+
+# web app
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-dotenv>=1.0

@@ -1,0 +1,21 @@
+[project]
+name = "wedding-planner"
+version = "0.1.0"
+description = "Wedding planner agent with a web interface: flights, venues and a playlist."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    # agent
+    "langchain>=1.0",
+    "langgraph>=1.0",
+    "langchain-google-genai>=3.0",
+    "langchain-community>=0.4",
+    "langchain-mcp-adapters>=0.3.2",
+    "mcp>=1.20",
+    "tavily-python>=0.7",
+    "sqlalchemy>=2.0",
+    # web app
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "python-dotenv>=1.0",
+]
